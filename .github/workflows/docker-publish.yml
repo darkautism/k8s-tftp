@@ -50,7 +50,7 @@ jobs:
             type=semver,pattern={{major}}
 
       - name: Build and push multi-platform image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           platforms: linux/amd64,linux/arm64
